@@ -1,28 +1,16 @@
-// import java.util.ArrayDeque;
-import java.util.LinkedList;
-import java.util.Queue;
+import java.util.Scanner;
 
 public class FirstLecture {
     public static void main(String[] args) {
-        Queue<Integer>q=new LinkedList<>();
-        q.add(10);
-        q.add(20);
-        q.add(30);
-        q.add(40);
-        q.add(50);
-        q.add(60);
-        q.add(70);
-        System.out.println(q);
-        System.out.println(q.size());
-        System.out.println(q.peek());
-        System.out.println(q.remove());
-        System.out.println(q);
-        System.out.println(q.size());
-        System.out.println(q.poll());
-        System.out.println(q);
-        System.out.println(q.size());
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter your name :");
+        String s = sc.nextLine();
+        System.out.println(s);
+        System.out.println("Enter about yourself :");
+        String x=sc.next();//it will only print behind the space like if the user enter the string like this "He is a student of 6th semester" it will print only He becuase after He space comes and it will not print the other string 
+        //but in nextLine it print all the string that is entered by the user
+        System.out.println(x);
+        
 
-            
-    
     }
 }
