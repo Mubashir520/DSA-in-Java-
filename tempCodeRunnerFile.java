@@ -1,3 +1,3 @@
-for(int i=0;i<b.length-1;i++){
-    //     for(int j=0)
-    //  }
+System.out.print(index+" "+target);
+        // System.out.println();
+        // System.out.print(index2+" "+target);
