@@ -1,1 +1,4 @@
- a.AddAtHead(10);
+  for(int ele:a){
+    //     st.push(ele);
+    //   }
+    //   System.out.println(st);

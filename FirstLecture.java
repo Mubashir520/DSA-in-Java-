@@ -1,21 +1,28 @@
-import java.util.HashMap;
+// import java.util.ArrayDeque;
+import java.util.LinkedList;
+import java.util.Queue;
 
 public class FirstLecture {
     public static void main(String[] args) {
-        HashMap<String,Integer>Map=new HashMap<>();
-        Map.put("Mubashir",22);
-        Map.put("Hassan", 5);
-        Map.put("Raghav", 25);
-        Map.put("Muzammal", 21);
-        Map.put("Mudasser", 34);
-        Map.put("Steve smith", 37);
-       System.out.println(Map+" "+Map.size());
-        System.out.println(Map.get("Mubashir"));
-        System.out.println(Map.get("Mubashir"));
-        System.out.println(Map.remove("Mubashir"));
-        System.out.println(Map.size());
-        System.out.println(Map);
-        Map.replace("Abdul waheed", 37);
-        System.out.println(Map);
+        Queue<Integer>q=new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        q.add(40);
+        q.add(50);
+        q.add(60);
+        q.add(70);
+        System.out.println(q);
+        System.out.println(q.size());
+        System.out.println(q.peek());
+        System.out.println(q.remove());
+        System.out.println(q);
+        System.out.println(q.size());
+        System.out.println(q.poll());
+        System.out.println(q);
+        System.out.println(q.size());
+
+            
+    
     }
 }
